@@ -7,7 +7,7 @@
   <meta name="description" content="Artificial is an ongoing community arts publication exploring human perspectives on artificial intelligence, rooted in East Vancouver.">
   <title>ARTIFICIAL — A community publication about AI</title>
   <style>
-    :root{--yellow:#fbc810;--paper:#f2eee5;--ink:#191813;--pink:#f4c0d5;--black:#161510;--mono:"Courier New",Courier,monospace;--display:Impact,"Arial Narrow","Franklin Gothic Condensed",sans-serif;--body:Arial,Helvetica,sans-serif}
+    :root{--yellow:#fbc810;--paper:#f2eee5;--ink:#191813;--red:#f04435;--black:#161510;--mono:"Courier New",Courier,monospace;--display:Impact,"Arial Narrow","Franklin Gothic Condensed",sans-serif;--body:Arial,Helvetica,sans-serif}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--body);line-height:1.5}
@@ -18,7 +18,7 @@
     .wrap{max-width:1320px;margin:auto;padding-inline:clamp(20px,5vw,70px)}
     header{border-bottom:2px solid var(--ink);background:var(--paper)}
     .nav{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
-    .wordmark{font-family:var(--display);font-size:clamp(25px,3.6vw,36px);line-height:1;letter-spacing:-.035em}
+    .wordmark{font-family:var(--display);font-size:clamp(25px,3.6vw,36px);line-height:1;letter-spacing:.005em}
     .navlinks{display:flex;align-items:center;gap:clamp(14px,3vw,40px);font-family:var(--mono);font-weight:bold;font-size:13px}
     .navlinks a:hover,.textlink:hover{text-decoration:underline;text-underline-offset:4px}
     .hero{background:var(--yellow);border-bottom:2px solid var(--ink);padding:clamp(32px,5vw,76px) 0}
@@ -26,12 +26,12 @@
     .hero-inner > div:first-child{container-type:inline-size}
     .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.035em;margin:0 0 14px;font-weight:bold}
     h1,h2,h3,p{margin-top:0}
-    h1{font-family:var(--display);font-weight:900;font-size:clamp(65px,8.8vw,132px);font-size:min(15.3cqw,176px);letter-spacing:-.048em;line-height:.87;margin:16px 0 24px;white-space:nowrap}
+    h1{font-family:var(--display);font-weight:900;font-size:clamp(62px,8.4vw,126px);font-size:min(14.6cqw,170px);letter-spacing:.012em;line-height:.93;margin:16px 0 24px;white-space:nowrap}
     .intro{font-family:var(--mono);font-size:clamp(18px,2vw,25px);font-weight:bold;line-height:1.32;max-width:620px;margin-bottom:28px}
     .hero-copy{max-width:520px;font-size:clamp(16px,1.6vw,19px);margin-bottom:30px}
     .action{display:inline-flex;gap:12px;align-items:center;justify-content:center;min-height:48px;background:var(--ink);color:var(--paper);padding:11px 20px;font-family:var(--mono);font-size:14px;font-weight:bold;border:2px solid var(--ink)}
     .action:hover{background:var(--paper);color:var(--ink)}
-    .prompt-poster{min-height:350px;padding:clamp(26px,4vw,50px);border:2px solid var(--ink);background:var(--pink);box-shadow:10px 10px 0 var(--ink);display:flex;flex-direction:column;justify-content:space-between;transform:rotate(2deg)}
+    .prompt-poster{min-height:350px;padding:clamp(26px,4vw,50px);border:2px solid var(--ink);background:var(--red);box-shadow:10px 10px 0 var(--ink);display:flex;flex-direction:column;justify-content:space-between;transform:rotate(2deg)}
     .prompt-mark{font-family:var(--mono);font-weight:bold;font-size:13px;border-bottom:2px solid var(--ink);padding-bottom:10px}
     .prompt{font-family:var(--display);font-weight:900;font-size:clamp(68px,9vw,128px);line-height:.86;letter-spacing:-.04em;margin:30px 0 14px}
     .blank{height:clamp(56px,8vw,92px);border-bottom:6px solid var(--ink);margin:0 0 24px}
@@ -44,11 +44,13 @@
     article p{max-width:42ch;margin:0 0 20px;font-size:18px}
     article .status{margin-top:auto;font-family:var(--mono);font-size:13px;font-weight:bold;padding-top:16px;border-top:1px solid var(--ink);}
     article.zine{background:var(--paper)}
-    article.talk{background:var(--pink)}
+    article.talk{background:var(--red)}
     .status span{display:inline-block;background:var(--ink);color:var(--paper);padding:7px 10px}
     .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,64px);padding:clamp(36px,7vw,88px) 0 0;align-items:start}
     .about h2{margin-bottom:7px}
     .about p{max-width:65ch;font-size:18px;margin-bottom:18px}
+    .about .resource-link{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+    .about .resource-link:hover{text-decoration-thickness:2px}
     .about .textlink{font-family:var(--mono);font-size:14px;font-weight:bold;display:inline-block;margin-top:5px;text-decoration:underline;text-underline-offset:3px}
     footer{background:var(--ink);color:var(--paper);margin-top:20px}
     .foot{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:24px;padding-bottom:24px;font-family:var(--mono);font-size:13px;flex-wrap:wrap}
@@ -56,7 +58,7 @@
     @media (max-width:820px){
       .hero-inner{grid-template-columns:1fr}
       .prompt-poster{width:min(100%,460px);min-height:320px;margin:8px 7px 15px 0;transform:rotate(1deg)}
-      h1{font-size:min(15.3cqw,140px)}
+      h1{font-size:min(14.6cqw,135px)}
       .about{grid-template-columns:1fr}
     }
     @media (max-width:530px){
@@ -65,7 +67,7 @@
       .split{grid-template-columns:1fr}
       article+article{border-left:0;border-top:2px solid var(--ink)}
       .hero-inner{gap:30px}
-      h1{font-size:min(15.3cqw,80px)}
+      h1{font-size:min(14.6cqw,80px)}
       .prompt-poster{width:calc(100% - 10px);min-height:280px;transform:none;box-shadow:7px 7px 0 var(--ink)}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -90,7 +92,7 @@
           <p class="eyebrow">EAST VANCOUVER / WORDS + IMAGES</p>
           <h1 id="site-title">ARTIFICIAL</h1>
           <p class="intro">A collection of human perspectives on artificial intelligence.</p>
-          <p class="hero-copy">What do we imagine, fear, hope for and question when we talk about AI? Artificial makes room for the answers that don't fit neatly into a chatbot.</p>
+          <p class="hero-copy">What do we imagine, fear, hope for and question when we talk about AI? The story of AI is being written right now, largely by the loudest and most powerful voices. <em>Artificial</em> is an act of resistance. This is an invitation to participate in shaping that story.</p>
           <a class="action" href="#talk-back">TALK BACK <span aria-hidden="true">↘</span></a>
         </div>
         <div class="prompt-poster">
@@ -118,7 +120,7 @@
         <div>
           <p>Artificial began as a participatory arts-based directed study in the University of British Columbia's Master of Educational Technology program. Rooted in East Vancouver, it brings everyday perspectives into conversations about artificial intelligence through street posters, writing, collage and collective art-making.</p>
           <p>Its next chapter is an independent community arts publication. Future contributions will be separate from the original UBC research project.</p>
-          <p><strong>More to come:</strong> the AI picture dictionary and an online edition of the zine.</p>
+          <p><strong>More:</strong> <a class="resource-link" href="https://pressbooks.bccampus.ca/artificial/">AI Picture Dictionary</a> · Online edition of the zine</p>
         </div>
       </section>
     </div>
